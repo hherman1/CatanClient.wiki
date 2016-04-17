@@ -11,6 +11,7 @@ Here is a list of cool new features since our last demonstration:
   - Fully dynamic/reflective of gamestate
 * Stability improvements/large rework to Action system
   - Local copy of gamestate + unaltered copy
+* Tree-based rendering
 * Fully functional Catan
   - Initial turn order 
   - Resource generation
