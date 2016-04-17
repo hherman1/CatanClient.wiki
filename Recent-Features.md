@@ -1,5 +1,3 @@
-Welcome to the CatanClient wiki!
-
 Here is a list of cool new features since our last demonstration:
 
 * Pre-render game-board
